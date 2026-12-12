@@ -3,7 +3,7 @@
 
 ### 🌐 Connect with Me
 
-<div align="center">
+<div>
 
 - [linkedin](https://linkedin.com/in/joshuabutner)
 - [contra](https://contra.com/heyjawrsh)

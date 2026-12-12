@@ -1,9 +1,22 @@
 
 <!-- <div align="center"><img src="https://readme-typing-svg.demolab.com?font=F77+Minecraft&size=24&letterSpacing=2.5px&pause=1000&color=F52E9C&background=332BB800&center=true&vCenter=true&width=1000&height=60&lines=Howdy+%F0%9F%91%8B+I'm+Jawrsh!;%E2%9D%A4%EF%B8%8F%E2%80%8D%F0%9F%94%A5+Designing+%F0%9F%A7%A0+Learning+%F0%9F%91%A8%E2%80%8D%F0%9F%94%AC+Experimenting+%F0%9F%92%BB+Collaborating;If+I+can+help+you%2C+I+would+love+to!+%F0%9F%92%9C+Just+reach+out!" alt="Typing SVG" /></div> -->
 
-### 🌐 Connect with Me
+### 👋 Hi! I'm Josh!
 
-<div>
+I've been designing and building for the web since 2005. I've work with small startups and huge orgs, founded three studios, and assisted non-profits. I love helping others via my work, so if you'd like to learn more please reach out!
+
+Recently I've been really into:
+- ✨ creating 0->1 brand systems for founders
+- 💪 designing & building products at scale
+- 👾 leveling up with AI across the board
+- 💻 creative coding (threejs, g splats, etc)
+- 🔃 dog-fooding projects 
+- ⛏️ playing Minecraft with my kids
+- 🦮 cuddling my menagerie of critters
+
+<!-- ### 🌐 Connect with Me -->
+
+<!-- <div>
 
 - [linkedin](https://linkedin.com/in/joshuabutner)
 - [contra](https://contra.com/heyjawrsh)
@@ -15,7 +28,7 @@
 - [claude](https://claude.ai/u/jawrsh)
 
 </div>
-
+ -->
 ---
 
 ### 📊 GitHub Stats

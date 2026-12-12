@@ -3,16 +3,19 @@
 
 ### 👋 Hi! I'm Josh!
 
-I've been designing and building for the web since 2005. I've work with small startups and huge orgs, founded three studios, and assisted non-profits. I love helping others via my work, so if you'd like to learn more please reach out!
+I've been designing and building for the web since 2005. I've worked with small startups as well as huge orgs, founded three studios, and assisted non-profits. For the last decade I've worked as Senior Designer & Developer on the SXSW & SXSW EDU Software team- creating applications and websites that serve more than 500K attendees annually. 
 
 Recently I've been really into:
 - ✨ creating 0->1 brand systems for founders
 - 💪 designing & building products at scale
 - 👾 leveling up with AI across the board
+- 🧠 learning- languages, skills, techniques, everything!
 - 💻 creative coding (threejs, g splats, etc)
-- 🔃 dog-fooding projects 
+- 🔃 dog-fooding li'l projects
 - ⛏️ playing Minecraft with my kids
 - 🦮 cuddling my menagerie of critters
+
+I love meeting new people and helping others. Reach out if the feeling strikes ya!
 
 <!-- ### 🌐 Connect with Me -->
 
